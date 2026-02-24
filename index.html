@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>H-Test Cranial Nerve Lesion Trainer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <h1>H-Test Cranial Nerve Lesion Trainer</h1>
+      <p>Practice ocular motor lesions (CN III, IV, VI) with gaze-based cases, orbit visuals, and spaced repetition.</p>
+    </header>
+
+    <section class="grid">
+      <article class="panel">
+        <h2>Case Card</h2>
+        <p id="prompt" class="prompt">Loading case…</p>
+
+        <details id="answerBox">
+          <summary>Reveal explanation</summary>
+          <div id="answer"></div>
+        </details>
+
+        <div class="ratings" aria-label="Spaced repetition ratings">
+          <button data-rate="0" class="again">Again</button>
+          <button data-rate="1">Hard</button>
+          <button data-rate="2">Good</button>
+          <button data-rate="3" class="easy">Easy</button>
+        </div>
+
+        <div class="meta">
+          <p id="queueStats"></p>
+          <button id="resetBtn" class="reset">Reset progress</button>
+        </div>
+      </article>
+
+      <article class="panel visuals">
+        <h2>Visual Correlation</h2>
+        <div id="orbitScene" class="orbit-scene" aria-live="polite"></div>
+        <svg id="hMap" viewBox="0 0 760 340" role="img" aria-label="H-test gaze map"></svg>
+      </article>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
